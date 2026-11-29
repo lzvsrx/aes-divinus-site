@@ -2,8 +2,11 @@
 
 Site estatico em portugues publicado no GitHub Pages: https://lzvsrx.github.io/aes-divinus-site/
 
-Atualização distribuída: **0.16.0**, de 28/11/2026. O pacote Windows e
-seu SHA-256 estão em [GitHub Releases](https://github.com/lzvsrx/aes-divinus-site/releases/tag/v0.16.0).
+Atualização distribuída: **0.17.0**, de 29/11/2026. O pacote Windows e
+seu SHA-256 estão em [GitHub Releases](https://github.com/lzvsrx/aes-divinus-site/releases/tag/v0.17.0).
+O guia explica a montagem por peça, materiais, proteção, peso, agilidade e a
+migração dos conjuntos antigos. Falhas ao salvar construções, armas Aes ou
+juramentos agora restauram o estado anterior.
 Esta atualização inclui armaduras individuais, afastamentos temporários por
 excessos e correções das câmeras de combate. A distribuição pelo GitHub funciona
 sem AppID Steam; não representa lançamento ou aprovação no Steam.

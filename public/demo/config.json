@@ -6,7 +6,7 @@
   "executable": "game",
   "experimentalVK": false,
   "fileSizes": {
-    "game.pck": 1720808,
+    "game.pck": 1725992,
     "game.wasm": 39514754
   },
   "focusCanvas": true,
